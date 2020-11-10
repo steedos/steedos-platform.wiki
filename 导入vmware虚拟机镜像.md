@@ -9,6 +9,6 @@ windows可以安装 [Workstation Pro](https://www.vmware.com/go/downloadworkstat
  - 执行`sudo su`（密码adminhotoa）使用root权限
  - 执行`vi /etc/netplan/50-cloud-init.yaml`
  - 修改 addresses、gateway4、nameserver下的address 并保存
- - 执行 sudo netplan apply应用刚才的修改
+ - 执行 `sudo netplan apply`应用刚才的修改
  - 查看ip地址 `ip addr`  确认ip已修改
 7. 浏览器访问系统 `http://{虚拟机ip}:5080`，创建账户
