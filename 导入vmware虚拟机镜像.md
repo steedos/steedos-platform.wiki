@@ -1,5 +1,5 @@
 1. 下载vmware
-macOS可以安装 [VMware Fusion](https://www.vmware.com/cn/products/fusion/fusion-evaluation.html)
+macOS可以安装 [VMware Fusion](https://www.vmware.com/cn/products/fusion/fusion-evaluation.html);
 windows可以安装 [Workstation Pro](https://www.vmware.com/go/downloadworkstation-cn)
 2. 下载[steedos-project-oa虚拟机镜像](http://server-backups.oss-cn-beijing.aliyuncs.com/vmware-images/steedos-project-oa-vmware.zip)，并解压
 3. 打开vmware 点击打开虚拟机文件，选择steedos-project-oa-vmware文件夹下的ovf文件，并导入
