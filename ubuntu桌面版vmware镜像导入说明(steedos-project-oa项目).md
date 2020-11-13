@@ -8,6 +8,7 @@ windows可以安装 [Workstation Pro](https://www.vmware.com/go/downloadworkstat
 6. 桌面右击打开终端进入项目目录启动服务 
 - `cd ~/steedos-project-oa`
 - `pm2 start server.js`
+> 重启服务命令为 `pm2 restart server.js`
 7. 执行`ip addr` 查看本机ip，网卡2：ens160下为自动获取的ip
 8. 浏览器访问系统 `http://{虚拟机ip}:5080`，创建账户
 9. 如需要在虚拟机中开发，应用中已预先安装了vs code编辑工具
